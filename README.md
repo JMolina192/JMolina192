@@ -53,6 +53,19 @@ Mi objetivo es crear soluciones digitales útiles, organizadas y fáciles de uti
 
 </div>
 
+[Ver contribuciones y actividad directamente en GitHub](https://github.com/JMolina192#js-contribution-activity)
+
+## 🐍 Animación de contribuciones
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JMolina192/JMolina192/main/assets/github-snake-dark.svg">
+  <img alt="Serpiente animada que recorre mis contribuciones de GitHub" src="https://raw.githubusercontent.com/JMolina192/JMolina192/main/assets/github-snake.svg" />
+</picture>
+
+</div>
+
 ---
 
 <div align="center">
